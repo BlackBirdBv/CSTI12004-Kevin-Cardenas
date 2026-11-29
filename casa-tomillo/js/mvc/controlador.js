@@ -1,3 +1,5 @@
+//Ejercicio 3 (tarea para la S10) · Miniaplicación MVC de inscripciones
+
 class ControladorGrupo{
   constructor(modelo,vista){
     this.modelo = modelo;

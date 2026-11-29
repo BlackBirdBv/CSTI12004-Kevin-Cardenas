@@ -186,8 +186,18 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S09</td>
             <td>Objetos y clases + integración MVC · Introducción al DOM</td>
             <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA1/S09/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S09/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center">
+                <a href="UA1/S09/" target="_blank" rel="noopener">G1</a>
+                <a href="UA1/S09/repaso/index.html" target="_blank" rel="noopener">A1</a>
+                <a href="casa-tomillo/js/curso.html" target="_blank" rel="noopener">A2</a>
+                <a href="casa-tomillo/contacto.html" target="_blank" rel="noopener">A3</a>
+            </td>
+            <td align="center">
+                <a href="UA1/S09/capturas/" target="_blank" rel="noopener">G1</a>
+                <a href="UA1/S09/capturas/S09_autonoma_repaso.png" target="_blank" rel="noopener">A1</a>
+                <a href="UA1/S09/capturas/S09_autonoma_curso.png" target="_blank" rel="noopener">A2</a>
+                <a href="UA1/S09/capturas/S09_autonoma_casa-tomillo.png" target="_blank" rel="noopener">A3</a>
+            </td>
         </tr>
     </tbody>
 </table>
