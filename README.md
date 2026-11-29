@@ -149,7 +149,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S07</td>
             <td>Repeticiones, vectores y matrices</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td align="left">funcion y condiciones de uso de los bucles, arreglos y matrices</td>
             <td align="center">
                 <a href="luz-clara/index.html" target="_blank" rel="noopener">G1r</a>
                 <a href="casa-tomillo/cursos.html" target="_blank" rel="noopener">A1</a>
@@ -166,7 +166,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S08</td>
             <td>Funciones</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td align="left">Estructura, reglas y metodos en javascript</td>
             <td align="center">
                 <a href="luz-clara/contacto.html" target="_blank" rel="noopener">G1</a>
                 <a href="luz-clara/js/servicios.js" target="_blank" rel="noopener">G2</a>
@@ -185,7 +185,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S09</td>
             <td>Objetos y clases + integración MVC · Introducción al DOM</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td align="left">Estructutra uso de MVC y primeros pasos para uso de DOM</td>
             <td align="center">
                 <a href="UA1/S09/" target="_blank" rel="noopener">G1</a>
                 <a href="UA1/S09/repaso/index.html" target="_blank" rel="noopener">A1</a>
