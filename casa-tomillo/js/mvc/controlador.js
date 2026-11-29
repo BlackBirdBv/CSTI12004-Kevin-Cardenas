@@ -5,11 +5,11 @@ class ControladorGrupo{
   }
   inscribir(nombre, personas){
     const inscripcion = new Inscripcion(nombre,personas);
-    if (!this.modelo.ocupados(inscripcion)) {
+    if (!this.modelo.agregar(inscripcion)) {
       this.vista.error(`No hay cupo para ${nombre}: ${personas}`);
     }
   }
   actualizar(){
-    this.vista.mostrar(this.modelo.lista);
+    this.vista.mostrar(this.modelo);
   }
 }

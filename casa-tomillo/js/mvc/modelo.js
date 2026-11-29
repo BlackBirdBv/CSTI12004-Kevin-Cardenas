@@ -1,5 +1,5 @@
 // modelo.js - MODELO: inscripciones de un grupo (máximo 8 personas) 
-class in { 
+class Inscripcion { 
   constructor(nombre, personas) { 
     this.nombre = nombre; 
     this.personas = personas; 
