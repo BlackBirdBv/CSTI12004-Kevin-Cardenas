@@ -22,4 +22,8 @@ class Grupo {
     this.lista.push(inscripcion); 
     return true; 
   } 
+
+  forEach(callback){
+    this.lista.forEach(callback);
+  }
 } 
