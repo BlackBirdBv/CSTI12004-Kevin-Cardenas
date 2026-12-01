@@ -743,6 +743,46 @@ conversión</b></summary>
 | Explico qué hace el modelo, la vista y el controlador.                    | x  |        | 
 </details>          
 
+<details> 
+<summary>▼<b>Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores</b></summary> 
+**El árbol de UA2/S10/arbol/index.html** (complete con ├─ y └─) 
+  
+```text 
+body 
+├─  h1
+├─  p
+├─  ul
+    ├─ li
+    ├─ li
+    ├─ li
+└─ script
+``` 
+  
+**¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe) 
+  
+| # | Código                                                      | Mi predicción                            | Comprobado | 
+|---|-------------------------------------------------------------|------------------------------------------|------------| 
+| 1 | `document.getElementById("titulo").textContent`             | regresa el contenido de titulo           |     si     | 
+| 2 | `document.getElementsByClassName("plato").length`           | regresa la cuantas veces repite "plato"  |     si     | 
+| 3 | `document.querySelector(".plato").textContent`              | regresa el contenido "plato"             |     si     | 
+| 4 | `document.querySelectorAll("li")[1].textContent`            | regresa el contenido de 2do "li"         |     si     | 
+| 5 | `document.getElementById("precio").parentElement.tagName`   | regresa la etiqueta padre                |     si     | 
+| 6 | `p.textContent (después del innerHTML)`                     | regresa texto dentro del elemento        |     si     | 
+| 7 | `document.getElementById("precio") (después del innerHTML)` | regresa el contenido de precio en el DOM |     si     | 
+  
+**Autoevaluación** 
+  
+| Indicador                                                      | Sí | Aún no | 
+|----------------------------------------------------------------|----|--------| 
+| Explico qué es el DOM y dibujo un árbol de nodos.              | x  |        | 
+| Busco un nodo por id y con querySelector.                      | x  |        | 
+| Busco varios por clase, etiqueta, name y con querySelectorAll. | x  |        | 
+| Distingo textContent de innerHTML.                             | x  |        | 
+| Creo un nodo y lo agrego con append.                           | x  |        | 
+| Cambio la vista de la miniaplicación sin tocar el modelo.      | x  |        | 
+  
+</details>
+
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
 ---
