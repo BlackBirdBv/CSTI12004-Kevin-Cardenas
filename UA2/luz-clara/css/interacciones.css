@@ -27,7 +27,9 @@ texto blanco sobre un fondo rojo*/
 /* Obras favoritas de galeria (favoritas.js) */
 #mosaico .pieza{
   position: relative;
-  transition: opacity 0.3s, filter 0.3s;
+  transition: 
+    opacity 0.3s, 
+    filter 0.3s;
   cursor: pointer;
 }
 
@@ -48,7 +50,7 @@ texto blanco sobre un fondo rojo*/
   text-shadow: 0 0 0.4rem rgba(0, 0, 0, 0.7);
 }
 /* clase solo favoritas para que las demas se apaguen */
-#mosaico.solo-favoritas .pieza:not(.favoritas){
+#mosaico.solo-favoritas .pieza:not(.favorita){
   opacity: 0.15;
   filter: grayscale(1);
 }

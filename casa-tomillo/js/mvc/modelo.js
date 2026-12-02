@@ -26,4 +26,4 @@ class Grupo {
   forEach(callback){
     this.lista.forEach(callback);
   }
-} 
+}
