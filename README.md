@@ -783,6 +783,31 @@ body
   
 </details>
 
+<summary>▼<b>Clase 12 · 30/11/2026 · Eventos</b></summary> 
+  
+**¿Qué pasa?** (prediga y luego compruebe en su sitio) 
+  
+| # | Situación                                                         |         Mi predicción          | Comprobado | 
+|---|-------------------------------------------------------------------|--------------------------------|------------| 
+| 1 | `boton.addEventListener("click", avisar())`                       | se ejecuta avisar sin el click |     si     | 
+| 2 | `boton.addEventListener("onclick", avisar)`                       | undenfinined                   |     si     | 
+| 3 | `form.addEventListener("submit", () => { … }) sin preventDefault` | undenfinined                   |     si     | 
+| 4 | `Doble clic en un título de clic.js`                              | nada                           |     si     | 
+| 5 | `"7" + 1 al leer personas sin Number`                             | devuelve 71                    |     si     | 
+  
+**Autoevaluación** 
+  
+| Indicador                                                      | Sí | Aún no | 
+|----------------------------------------------------------------|----|--------| 
+| Registro un evento con addEventListener.                       | x  |        | 
+| Uso el objeto evento (type, target, key) y preventDefault.     | x  |        | 
+| Uso eventos de mouse: click, dblclick, mouseover, mouseout.    | x  |        | 
+| Uso eventos de teclado: keydown y keyup.                       | x  |        | 
+| Uso input, change y submit en un formulario.                   | x  |        | 
+| Conecto un formulario con el controlador de la miniaplicación. | x  |        | 
+  
+</details> 
+
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
 ---
