@@ -8,4 +8,3 @@ controladorGrupo.inscribir("Jorge Vega", 4);
 controladorGrupo.inscribir("Elena Ruiz", 2);
 
 controladorGrupo.actualizar();
-
