@@ -1,0 +1,26 @@
+/* Ejercicio 1 · El estado del grupo con clases */
+.grupo-abierto{
+  width: 220px;
+  color: var(--blanco);
+  background-color: #02470d;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+}
+
+.grupo-lleno{
+  width: 220px;
+  color: var(--blanco);
+  background-color: #be6600;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+}
+
+.aviso-error{
+  color: var(--blanco);
+  background-color: #b23a2e;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+}

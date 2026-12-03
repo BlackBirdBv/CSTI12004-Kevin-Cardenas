@@ -16,10 +16,22 @@ class VistaGrupo{
       listaIndice.textContent = `${x.nombre}: ${x.personas}`;
       ul.append(listaIndice);
     });
+
+    const lleno = grupo.ocupados() === 8;
+    estadoGrupo.classList.toggle("grupo-abierto", !lleno);
+    estadoGrupo.classList.toggle("grupo-lleno", lleno);
+    
   }
   error(texto){
     const avisoGrupo = document.getElementById("aviso-grupo");
     avisoGrupo.textContent = texto;
+    avisoGrupo.classList.add("aviso-error");
     console.error(texto);
   } 
+
+  limpiarError(){
+    const avisoGrupo = document.getElementById("aviso-grupo");
+    avisoGrupo.textContent = "";
+    avisoGrupo.remove("aviso-error");
+  }
 }
