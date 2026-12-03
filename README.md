@@ -175,8 +175,8 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
                 <a href="UA1/S08/turnos/index.html" target="_blank" rel="noopener">A3</a>
             </td>
             <td align="center">
-                <a href="UA1/S08/capturas/S08_guiada_luz-clara.png" target="_blank" rel="noopener">Ver</a>
-                <a href="UA1/S08/capturas/S08_guiada_servicios.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA1/S08/capturas/S08_guiada_luz-clara.png" target="_blank" rel="noopener">G1</a>
+                <a href="UA1/S08/capturas/S08_guiada_servicios.png" target="_blank" rel="noopener">G2</a>
                 <a href="UA1/S08/capturas/S08_autonoma_casa-tomillo.png" target="_blank" rel="noopener">A1</a>
                 <a href="UA1/S08/capturas/S08_autonoma_listado.png" target="_blank" rel="noopener">A2</a>
                 <a href="UA1/S08/capturas/S08_autonoma_turnos.png" target="_blank" rel="noopener">A3</a>
@@ -236,15 +236,34 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S12</td>
             <td>Modificación de estilos con JavaScript</td>
             <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center">
+                <a href="luz-clara/js/mvc/solicitud.js" target="_blank" rel="noopener">G1</a>
+                <a href="luz-clara/js/contador.js" target="_blank" rel="noopener">G2</a>
+                <a href="casa-tomillo/js/mvc/incribir.js" target="_blank" rel="noopener">A1</a>
+                <a href="casa-tomillo/js/elegir.js" target="_blank" rel="noopener">A2</a>
+                <a href="UA2/S12/teclas/index.html" target="_blank" rel="noopener">A3</a>
+            </td>
+            <td align="center">
+                <a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S12/capturas/S11_guiada_contador.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S12/capturas/S11_autonoma_casa-tomillo.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S12/capturas/S11_autonoma_tabla.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S12/capturas/S11_autonoma_teclas.png" target="_blank" rel="noopener">Ver</a>
+            </td>
         </tr>
         <tr>
             <td align="center">S13</td>
             <td>Estados de controles: radio, checkbox y select</td>
             <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S13/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S13/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"> 
+                <a href="luz-clara/galeria.html" target="_blank" rel="noopener">G1-G2</a>
+                <a href="UA2/S13" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S13" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S13" target="_blank" rel="noopener">Ver</a>
+            </td>
+            <td align="center">
+                <a href="UA2/S13/capturas/S12_guiada_luz-clara_Y_ S12_guiada_galeria.png" target="_blank" rel="noopener">G1-G2</a>
+            </td>
         </tr>
         <tr>
             <td align="center">S14</td>
