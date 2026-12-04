@@ -21,7 +21,7 @@ tipoSesion.addEventListener("chance", () => {
   ayudaTipo.textContent = `Desde ¢${precio1.toLocalreString("es-CR")}`;
 });
 
-//Submit se pulsa enviar solicitud
+//PARTE B . "Submit" se pulsa enviar solicitud
 formulario.addEventListener("submit", (evento) => {
   //cancelar el envio normal
   evento.preventDefault();
@@ -37,3 +37,9 @@ formulario.addEventListener("submit", (evento) => {
   //borrar la ayuda de precio 
   ayudaTipo.textContent = "";
 });
+
+// PARTE C: (S15) Al cargar la pagina recupere las recargar guardadas 
+if (reservas.cargar()) {
+  reservas.actualizar();  //la vista muestra las guardadas
+  console.log("Reservas recuperadas de localeStorage");
+}
