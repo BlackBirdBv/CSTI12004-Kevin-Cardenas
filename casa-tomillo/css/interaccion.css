@@ -24,3 +24,17 @@
   border-radius: var(--radio);
   font-weight: bold;
 }
+
+/* Ejercicio 2 · Una sola fila elegida */
+tr.encima th,
+tr.encima td{
+  background-color: #d2ffd7;
+  transition: background-color 0.15s ease;
+}
+
+tr.seleccionada th,
+tr.seleccionada td {
+  color: var(--blanco);
+  background-color: #3D5A40 !important;
+  transition: background-color 0.15s ease;
+}
