@@ -33,12 +33,14 @@ formulario.addEventListener("submit", (evento) => {
   reservas.reservar(cliente1, servicio, precioTipo[tipo]);
   //redibuja la lista. el contorlador le entrega al modelo y el modelo a la  vista
   reservas.actualizar();
+  reservas.guardar();
   formulario.reset(); //limpia el formulario para la proxima solicitud
   //borrar la ayuda de precio 
   ayudaTipo.textContent = "";
 });
 
 // PARTE C: (S15) Al cargar la pagina recupere las recargar guardadas 
+// guarda lo de cotrolador en localStorage 
 if (reservas.cargar()) {
   reservas.actualizar();  //la vista muestra las guardadas
   console.log("Reservas recuperadas de localeStorage");
