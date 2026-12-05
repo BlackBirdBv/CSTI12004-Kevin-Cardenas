@@ -836,25 +836,25 @@ body
 
 **¿Qué muestra?** (UA2/S13/predice: prediga y luego compruebe)
 
-| # |                               Código                                | Mi predicción | Comprobado |
-|---|---------------------------------------------------------------------|---------------|------------|
-| 1 | `c.style.color (el color viene del <style>)`                        |  |  |
-| 2 | `c.style.color después de c.style.color = "red"`                    |  |  |
-| 3 | `c.classList.toggle("activa") (no la tiene)`                        |  |  |
-| 4 | `c.classList.contains("activa")`                                    |  |  |
-| 5 | `c.classList.toggle("activa") otra vez`                             |  |  |
-| 6 | `c.className después de add("x") dos veces`                         |  |  |
-| 7 | `document.body.children.length después de c.style.display = "none"` |  |  |
+| # |                               Código                                |      Mi predicción      |     Comprobado      |
+|---|---------------------------------------------------------------------|-------------------------|---------------------|
+| 1 | `c.style.color (el color viene del <style>)`                        | vacio ""                |         si          |
+| 2 | `c.style.color después de c.style.color = "red"`                    | red                     |         si          |
+| 3 | `c.classList.toggle("activa") (no la tiene)`                        | se agrega               |         si          |
+| 4 | `c.classList.contains("activa")`                                    | verifica si esta activa |         si          |
+| 5 | `c.classList.toggle("activa") otra vez`                             | se quita                |         si          |
+| 6 | `c.className después de add("x") dos veces`                         | ????                    | "x", sin duplicados |
+| 7 | `document.body.children.length después de c.style.display = "none"` | desaparece              |    no hace nada     |
 
 **Autoevaluación**
 
-| Indicador | Sí | Aún no |
-|---|---|---|
-| Cambio propiedades de caja, texto, color y fondo con style. | | |
-| Oculto y muestro con display y muevo con position. | | |
-| Uso classList.add, remove, toggle y contains. | | |
-| Explico por qué conviene classList para los estados. | | |
-| Uso transition en el CSS para animar un cambio de clase. | | |
+| Indicador                                                   | Sí | Aún no |
+|-------------------------------------------------------------|----|--------|
+| Cambio propiedades de caja, texto, color y fondo con style. | x  |        |
+| Oculto y muestro con display y muevo con position.          | x  |        |
+| Uso classList.add, remove, toggle y contains.               | x  |        |
+| Explico por qué conviene classList para los estados.        | x  |        |
+| Uso transition en el CSS para animar un cambio de clase.    | x  |        |
 
 </details>
 
