@@ -147,3 +147,9 @@ texto blanco sobre un fondo rojo*/
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+/* boton desbanecido */
+.boton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

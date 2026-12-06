@@ -1,8 +1,14 @@
+// Ejercicio 1 · Opciones que dependen del taller y Ejercicio 2 · Resumen en vivo
 const selectTaller = document.getElementById('taller');
 const radioAvanzada = document.getElementById('avanzada');
 const fieldsetNivel = document.querySelector('fieldset.grupo-opciones');
 const inputPersonas = document.getElementById('personas');
 const radiosNivel = document.querySelectorAll('input[name="nivel"]');
+
+// Ejercicio 3 · Enviar solo con la casilla
+const checkboxAcepto = document.getElementById('acepto');
+const botonEnviar = document.querySelector('form button[type="submit"]');
+const formSolicitud = document.querySelector('form');
 
 const textosNivel = {
   ninguna: 'sin experiencia',
@@ -10,7 +16,7 @@ const textosNivel = {
   avanzada: 'formación previa'
 };
 
-// Crear el prrafo .resumen-cupo y agregarlo al grupo de radios
+// Crear el parrafo .resumen-cupo y agregarlo al grupo de radios
 const resumen = document.createElement('p');
 resumen.className = 'resumen-cupo';
 fieldsetNivel?.appendChild(resumen);
@@ -26,17 +32,17 @@ function revisarNivel() {
   }
 }
 
-// 2) Función nivelElegido con un for sobre los radios
+// Función nivelElegido con un for sobre los radios
 function nivelElegido() {
   for (let i = 0; i < radiosNivel.length; i++) {
-    if (radiosNivel[i].checked) {
+    if (radiosNivel[i].checked && !radiosNivel[i].disabled) {
       return textosNivel[radiosNivel[i].value] || radiosNivel[i].value;
     }
   }
   return '';
 }
 
-// 3) Función actualizarResumen con selectedOptions[0].textContent y Number(campo.value)
+// Funcion actualizarResumen con selectedOptions[0].textContent y Number(campo.value)
 function actualizarResumen() {
   if (!resumen) return;
 
@@ -55,12 +61,19 @@ function actualizarResumen() {
     : `${tallerNombre} · ${textoCupos}`;
 }
 
+// Funcion actualizarEnvioCT
+function actualizarEnvioCT() {
+  if (!botonEnviar || !checkboxAcepto) return;
+  botonEnviar.disabled = !checkboxAcepto.checked;
+}
+
 function actualizarTodo() {
   revisarNivel();
   actualizarResumen();
+  actualizarEnvioCT();
 }
 
-// 4) Conectar al change del select, al input de cupos y al change de cada radio (y al cargar)
+// Conectar al change del select, al input de cupos, al change de cada radio, al checkbox y al reset
 document.addEventListener('DOMContentLoaded', () => {
   actualizarTodo();
 
@@ -70,4 +83,12 @@ document.addEventListener('DOMContentLoaded', () => {
   for (let i = 0; i < radiosNivel.length; i++) {
     radiosNivel[i].addEventListener('change', actualizarResumen);
   }
+
+  // Ejercicio 3 
+  // change de la casilla
+  checkboxAcepto?.addEventListener('change', actualizarEnvioCT);
+  // evento reset
+  formSolicitud?.addEventListener('reset', () => {
+    setTimeout(actualizarTodo, 0);
+  });
 });
