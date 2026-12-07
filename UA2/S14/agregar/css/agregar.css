@@ -1,0 +1,51 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{font-size: 62.5%;}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+  margin: 5rem;
+}
+
+h1{
+  font-family: var(--fuente-titulo);
+  line-height: 1.25;
+  color: var(--verde);
+  font-size: 4rem;
+  margin: 1.5rem 0;
+}
+
+input{
+  width: 350px;
+  padding: 1rem;
+}
+
+button{
+  background-color: #a9b3b9;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.6rem;
+  border: none;
+}
+
+button:disabled{
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+ul{
+  padding: 1.5rem;
+  line-height: 1;
+}
+
+li{
+  font-size: 1.8rem;
+  margin-left: 3rem;
+}
+
