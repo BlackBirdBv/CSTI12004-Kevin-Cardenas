@@ -1,6 +1,6 @@
 {
   "estudio": "Luz Clara",
-  "Ubicacion": { "bario": "Barrio Escalante", "lat": 9.9339, "lng": -84.0655 },
+  "ubicacion": { "bario": "Barrio Escalante", "lat": 9.9339, "lng": -84.0655 },
   "servicios": [
     {
       "id": 1,
