@@ -272,8 +272,16 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S14</td>
             <td>JSON: sintaxis, estructura y validadores</td>
             <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S14/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S14/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center">
+                <a href="luz-clara/contacto.html" target="_blank" rel="noopener">G1</a>
+                <a href="casa-tomillo/js/estados.js" target="_blank" rel="noopener">A1</a>
+                <a href="UA2/S14/agregar/index.html" target="_blank" rel="noopener">A2</a>
+            </td>
+            <td align="center">
+                <a href="UA2/S14/capturas/S13_guiada_luz-clara.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S14/capturas/S13_autonoma_casa-tomillo.png" target="_blank" rel="noopener">Ver</a>
+                <a href="UA2/S14/capturas/S13_autonoma_agregar.png" target="_blank" rel="noopener">Ver</a>
+            </td>
         </tr>
         <tr>
             <td align="center">S15</td>
@@ -830,7 +838,6 @@ body
   
 </details> 
 
-
 <details>
 <summary>▼<b>Clase 13 · 02/12/2026 · Estilos con JavaScript</b></summary>
 
@@ -858,6 +865,31 @@ body
 
 </details>
 
+<details>
+<summary>▼<b>Clase 14 · 03/12/2026 · Estados de controles</b></summary>
+
+**¿Qué muestra?** (UA2/S14/predice: prediga y luego compruebe)
+
+| # | Código                                                   |   Mi predicción    |                      Comprobado                      |
+|---|----------------------------------------------------------|--------------------|------------------------------------------------------|
+| 1 | `a.checked (marcado en el HTML)`                         | true               |                          si                          |
+| 2 | `a.checked después de b.checked = true`                  | false              |                          si                          |
+| 3 | `s.value y s.selectedIndex al cargar`                    | valor de la opcion |                          si                          |
+| 4 | `s.value y s.selectedIndex después de s.value = "z"`     | ?????              |"z" existe: "z": "z". "z" no existe: "" y -1 pasa a -1|
+| 5 | `cambios después de c.checked = true (¿dispara change?)` | falso(no dispara)  |                          si                          |
+| 6 | `clics después de btn.click() (btn está disabled)`       | 0                  |                          si                          |
+
+**Autoevaluación**
+
+| Indicador                                              | Sí | Aún no |
+|--------------------------------------------------------|----|--------|
+| Leo y cambio checked en radio y checkbox.              | x  |        |
+| Encuentro el radio marcado de un grupo.                | x  |        |
+| Uso value, selectedIndex y options de un select.       | x  |        |
+| Habilito y deshabilito controles con disabled.         | x  |        |
+| Sé que asignar desde JS no dispara change y uso reset. | x  |        |
+
+</details>
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
