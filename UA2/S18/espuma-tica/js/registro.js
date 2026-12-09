@@ -44,7 +44,6 @@ class Registro {
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
     const dia = new Date(this.fecha).toLocaleDateString("es-CR");
     // plantilla para mostrar la lista
-    return (`${this.cliente} . ${this.cantidad} x ${this.item.nombre}` + 
-      ` .${this.total().toLocaleString()} . ${dia}`);
+    return `${this.cliente} . ${this.cantidad} x ${this.item.nombre}` + ` . ¢${this.total().toLocaleString()} . ${dia}`;
   }
 }
