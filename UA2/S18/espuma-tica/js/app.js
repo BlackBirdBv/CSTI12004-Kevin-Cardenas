@@ -65,10 +65,12 @@ function mostrarCatalogo() {
   for (const x of elegidos) {
     const li = document.createElement("li");
     li.textContent = `${x.nombre} . ${nombreCategoria(x.categoria)}` + ` . ${colones(x.precio)}`;
+
     if (!x.disponible) {
       li.classList.add("agotado");
       li.textContent += "(agotado)";
     }
+    
     if (x === destacado) {
       li.classList.add("destacado");
       listaCatalogo.prepend(li);  //el destacado va de primero
@@ -80,7 +82,7 @@ function mostrarCatalogo() {
   const disponibles = elegidos.filter((x) => x.disponible);
   const suma = disponibles.reduce((s, x) => s + x.precio, 0);
   const promedio = disponibles.length > 0 ? Math.round(suma / disponibles.length) : 0;
-  resumenCatalogo.textContent = `${disponibles.length} disponibles` + ` . promedio $ ${colones(promedio)}`;
+  resumenCatalogo.textContent = `${disponibles.length} disponibles . promedio ¢${colones(promedio)} `;
 }
 
 function llenarSelect() {
@@ -220,5 +222,4 @@ fetch("data/servicios.json")
   mostrarCatalogo();
   llenarSelect();
   revisarFormulario();
-
 }); 

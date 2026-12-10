@@ -1,0 +1,21 @@
+{
+  "negocio": "Nivel 99",
+  "productos": [
+    { "codigo": "VJ-01", "nombre": "Consola portátil", "categoria": "consola",
+      "precio": 189000, "disponible": true, "destacado": false },
+    { "codigo": "VJ-02", "nombre": "Consola de sobremesa", "categoria": "consola",
+      "precio": 329000, "disponible": false, "destacado": false },
+    { "codigo": "VJ-03", "nombre": "Juego de fútbol", "categoria": "juego",
+      "precio": 39000, "disponible": true, "destacado": false },
+    { "codigo": "VJ-04", "nombre": "Juego de aventuras", "categoria": "juego",
+      "precio": 35000, "disponible": true, "destacado": true },
+    { "codigo": "VJ-05", "nombre": "Juego de carreras", "categoria": "juego",
+      "precio": 29000, "disponible": true, "destacado": false },
+    { "codigo": "VJ-06", "nombre": "Control inalámbrico", "categoria": "accesorio",
+      "precio": 42000, "disponible": true, "destacado": false },
+    { "codigo": "VJ-07", "nombre": "Audífonos gamer", "categoria": "accesorio",
+      "precio": 27000, "disponible": true, "destacado": false },
+    { "codigo": "VJ-08", "nombre": "Tarjeta de memoria", "categoria": "accesorio",
+      "precio": 18000, "disponible": false, "destacado": false }
+  ]
+}
