@@ -36,7 +36,7 @@ class Registro {
     // (PRECIO_EXTRA si extra es true; si no, 0)
     const extra = this.extra ? PRECIO_EXTRA : 0;
     // subtotal - descuento + (PRECIO_EXTRA si extra es true; si no, 0)
-    return this.subtotal() - this.descuento + extra
+    return this.subtotal() - this.descuento() + extra
   }
 
   resumen() {
