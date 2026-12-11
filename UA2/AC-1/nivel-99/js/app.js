@@ -77,7 +77,7 @@ function mostrarCatalogo() {
   const suma = disponibles.reduce((s, x) => s + x.precio, 0);
   const promedio = disponibles.length > 0 ? Math.round(suma / disponibles.length) : 0;
   // e) resumen: "N disponibles · promedio ₡X"
-  resumenCatalogo.textContent = `${disponibles.length} disponibles . promedio ¢${colones(promedio)} `;
+  resumenCatalogo.textContent = `${disponibles.length} disponibles · promedio ${colones(promedio)} `; //corregido
 }
 
 function llenarSelect() {
@@ -104,7 +104,7 @@ function revisarFormulario() {
   const nombreOk = cliente.value.trim().length >= 3; 
   const cantidadOk = Number(cantidad.value) >= 1;
   // classList.toggle("error", …) en el nombre si escribió algo muy corto
-  cliente.classList.toggle("error", cliente.value.length >= 0 && !nombreOk);
+  cliente.classList.toggle("error", cliente.value.length > 0 && !nombreOk); //corregido
   // enviar.disabled = … (apagado si algo no está bien)
   enviar.disabled = !(nombreOk && cantidadOk && selItem.value !== "");
   // estimado: "Total estimado: ₡…" con registroDelFormulario().total()
@@ -163,7 +163,7 @@ formulario.addEventListener("submit", (evento) => {
 // ---------- 4. Geolocalización
 function mostrarUbicacion(u) {
   // "Ubicación guardada: lat, lng · fecha"
-  textoUbicacion.textContent = `Ubicación guardada: ${u.lat}, ${u.lng}` + ` ·  ${new Date(u.fecha.toLocaleString("es-CR"))}`
+  textoUbicacion.textContent = `Ubicación guardada: ${u.lat}, ${u.lng}` + ` ·  ${new Date(u.fecha).toLocaleString("es-CR")}` //corregido
 }
 
 // Pista: click en #ubicar: revisar "geolocation" in navigator,
